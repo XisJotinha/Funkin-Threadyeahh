@@ -235,6 +235,7 @@ class Project extends HXProject
 
         addHaxelib("hxflac");
 		if (target == Platform.ANDROID) addHaxelib("android-manager");
+		if (target == Platform.ANDROID) addHaxelib("extension-androidtools");
 		if (target == Platform.IOS) addHaxelib("extension-iostools");
 		if (isMobile()) addHaxelib("extension-haptics");
 		if (debug) addHaxelib("hxcpp-debug-server");
