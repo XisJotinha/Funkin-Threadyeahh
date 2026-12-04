@@ -50,7 +50,7 @@ jobs:
       - name: Matrix
         id: matrix
         env:
-          TARGETS: ${{ github.event.inputs.targets || 'all' }}
+          TARGETS: ${{ github.event.inputs.targets || 'android' }}
           BUILD_TYPE: ${{ github.event.inputs.build_type || 'release' }}
           FRESH: ${{ github.event.inputs.fresh_caches || 'false' }}
         run: |
