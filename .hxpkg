@@ -113,6 +113,10 @@
 				"branch": "7bb443e18b2fb6d3809ce37d1c39ec98288772be"
 			},
 			{
+				"name": "extension-androidtools",
+				"version": "2.2.2"
+			},
+            {
 				"name": "extension-haptics",
 				"link": "https://github.com/LimeExtensions/extension-haptics",
 				"branch": "8978b34b437f943a0d164bd6b3d8b69bd0025081"
