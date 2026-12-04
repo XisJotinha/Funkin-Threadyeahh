@@ -1,7 +1,7 @@
 package;
 
 #if android
-import extensions.androidtools.content.Context;
+import extension.androidtools.content.Context;
 #end
 
 import debug.FPSCounter;
